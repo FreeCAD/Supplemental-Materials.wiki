@@ -1,6 +1,6 @@
 >   [!IMPORTANT]  
 >   Before adding materials to this repository check the source license.
->   Some sources, such as [MatWeb](https://matweb.com/) allow you to use the information for personal use but don not allow redistribution.  
+>   Some sources, such as [MatWeb](https://matweb.com/) allow you to use the information for personal use but do not allow redistribution.  
 >   → _**DO NOT**_ add materials where the source materials do not allow redistribution.
 >   
 >   In many cases the source materials are not the original references. Refer to those as they often have more permissive license conditions.
